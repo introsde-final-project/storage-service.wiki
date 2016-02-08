@@ -1,12 +1,6 @@
 ### Supported API Requests
 
-`Request #1: GET /quote`
-
-Gives daily quote in `JSON` format.
-
-`Request #2: GET /foodrecomm`
-
-Gives food recommendation in `JSON` format.
+All the response of these APIs are in `JSON` format.
 
 `Request #1: GET /user`
 
@@ -95,3 +89,11 @@ Updates the activity identified by {activityId}.
 `Request #22: DELETE /activity/{activityId}`
 
 Deletes the activity identified by {activityId}.
+
+`Request #23: GET /quote`
+
+Gives daily quote.
+
+`Request #24: GET /foodrecomm`
+
+Gives food recommendation.
