@@ -1,6 +1,6 @@
 # Storage Service
 
-Storage Service integrates the Data Service and the External Adapter Service. Thus, it is based on SOAP protocol as well as RESTful APIs. It basically implements SOAP web services using JAX-WS, adding JPA to access databases for integration with Data Service. On the other hand it uses RESTful APIs to communicate with External Adapter Service. After the integration, it interacts with Business Logic Service and Process Centric Service in REST.
+Storage Service integrates the Data Service and the External Adapter Service. Thus, it is based on [SOAP Protocol](https://github.com/introsde-final-project/storage-service/wiki/SOAP-Operations) as well as [RESTful APIs](https://github.com/introsde-final-project/storage-service/wiki/Supported-APIs). It basically implements SOAP web services using JAX-WS, adding JPA to access databases for integration with Data Service. On the other hand it uses RESTful APIs to communicate with External Adapter Service. After the integration, it interacts with Business Logic Service and Process Centric Service in REST.
 
 #### Structure
 
@@ -88,7 +88,7 @@ Contains description of the dependencies of a module, its published artifacts an
 
 #### Program Execution
 
-To Execute Client:
+To Execute Server:
 
 1. Open the terminal.
 
